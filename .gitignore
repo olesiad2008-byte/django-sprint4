@@ -150,3 +150,10 @@ media/
 
 sent_emails/
 
+
+.env.*
+*.pem
+*.key
+*.tmp
+*.sqlite3-wal
+*.sqlite3-shm
